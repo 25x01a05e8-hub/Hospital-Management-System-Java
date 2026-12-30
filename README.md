@@ -41,4 +41,4 @@ The Hospital Management System is a Java-based application developed to manage p
 - HashMap – Searches records using unique IDs.
 - HashSet – Prevents duplicate IDs.
 - ## Programming Language
-- java
+  java
